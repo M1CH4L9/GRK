@@ -47,5 +47,5 @@ function setup() {
   img_sum.blend(img_g, 0, 0, 256, 256,0,0, 256, 256, ADD);
   img_sum.blend(img_b,0, 0, 256, 256, 0, 0, 256, 256, ADD);
 
-  image(img, 256, 256);
+  image(img_sum, 256, 256);
 }

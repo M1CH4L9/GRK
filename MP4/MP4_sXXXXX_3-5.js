@@ -58,7 +58,7 @@ function makeScale(sx, sy){
 }
 
 function makeRotation(theta){
-  return [[Math.cos(theta), Math.sin(theta), 0],[Math.sin(theta), Math.cos(theta), 0],[0, 0, 1]];
+  return [[Math.cos(theta), -Math.sin(theta), 0],[Math.sin(theta), Math.cos(theta), 0],[0, 0, 1]];
 }
 
 function makeShear(shx, shy){

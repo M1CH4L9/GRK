@@ -21,7 +21,7 @@ function setup() {
     imgA.updatePixels();
     imgB.updatePixels();
   //macierz=makeIdentity();
-  macierz = makeTranslation(50, 100);
+  //macierz = makeTranslation(50, 100);
   macierz=makeScale(2,2);
   //macierz=makeRotation(30/180*Math.PI);
   //macierz=makeShear(1,0);
